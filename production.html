@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>saatlaas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Petrona:ital,wght@0,100..900;1,100..900&family=Platypi:ital,wght@0,300..800;1,300..800&family=Syne+Tactile&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <style>
+        body {
+            background-color: #1f332e;
+            color: #e2d6d4;
+            font-family: "Platypi", serif;
+            font-weight: 300;
+        }
+
+        /* .navbar {
+            font-family: "Syne Tactile", system-ui;
+        } */
+
+        .nav-links a:hover {
+            color: rgb(247, 202, 143)
+        }
+    </style>
+</head>
+<body>   
+    <canvas id="light-trail"></canvas>
+
+    <!-- Navbar -->
+    <div>
+        <nav class="navbar">
+            <!-- left column -->
+            <div class="nav-left">saatlaas</div>
+
+            <!-- middle -->
+           <a href="index.html" class="nav-logo"><img class="nav-center" src="assets/logo11.png"></a>
+
+            <!-- right column -->
+            <!-- Hamburger menu -->
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="production.html">Production</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Production -->
+    <div class="production-section">
+       <div class="page-title"> 
+          <p>Production</p>
+       </div>
+
+       <!-- Grid format -->
+        <div class="parent">
+            <div class="child">
+                <div class="img-placeholder">
+                    <img src="assets/production/Kotteni cover.png" alt="Kotteni">
+                </div>
+                <a href="production.html">Kotteni</a>
+            </div>
+
+            <div class="child">
+                <div class="img-placeholder">
+                    <img src="assets/production/Mother_s_Child_.jpg" alt="Mother's Child">
+                </div>
+                <a href="production.html">Mother's Child</a>
+            </div>
+
+            <div class="child">
+                <div class="img-placeholder">
+                    <img src="assets/production/The Search.jpeg" alt="The Search">
+                </div>
+                <a href="https://vimeo.com/1136298704" target="_blank">
+                    The Search
+                </a>
+            </div>
+
+            <div class="child">
+                <div class="img-placeholder">
+                    <img src="assets/production/the and.png" alt="{The And}">
+                </div>
+                <a href="https://www.youtube.com/watch?v=GwNGCVpaOfE&vl=en" target="_blank">
+                    {The And}
+                </a>
+            </div>
+        </div>
+
+
+
+        <!-- <div class="work-list">
+        <div class="work-item about-textflames">
+            <a href="production.html">
+                Kotteni
+            </a>
+            <img class="work-image" src="assets/production/Kotteni cover.png" alt="Kotteni">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="production.html" target="_blank">
+                Mother's Child
+            </a>
+            <img class="work-image" src="assets/production/Mother_s_Child_.jpg" alt="Mother's Child">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://vimeo.com/1136298704" target="_blank">
+              The Search
+            </a>
+            <img class="work-image" src="assets/production/The Search.jpeg" alt="The Search">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://www.youtube.com/watch?v=GwNGCVpaOfE&vl=en" target="_blank">
+                {The And}
+            </a>
+            <img class="work-image" src="assets/production/the and.png" alt="{The And}">
+        </div> -->
+
+    </div>
+
+    <div style="margin-bottom: 20vh"></div>
+    <script src="script.js">
+    </script>
+</body>
+</html>

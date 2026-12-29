@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>saatlaas</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inknut+Antiqua:wght@300;400;500;600;700;800;900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Petrona:ital,wght@0,100..900;1,100..900&family=Platypi:ital,wght@0,300..800;1,300..800&family=Syne+Tactile&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="mobile.css">
+    <style>
+        body {
+            background-color: #1f332e;
+            color: #e2d6d4;
+            font-family: "Platypi", serif;
+            font-weight: 300;
+        }
+
+        /* .navbar {
+            font-family: "Syne Tactile", system-ui;
+        } */
+
+        .nav-links a:hover {
+            color: rgb(247, 202, 143)
+        }
+    </style>
+  </head>
+  <body>   
+    <canvas id="light-trail"></canvas>
+
+    <!-- Navbar -->
+    <div>
+        <nav class="navbar">
+            <!-- left column -->
+            <div class="nav-left">saatlaas</div>
+
+            <!-- middle -->
+           <a href="index.html" class="nav-logo"><img class="nav-center" src="assets/logo11.png"></a>
+
+            <!-- right column -->
+            <!-- Hamburger menu -->
+            <button class="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="writing.html">Writing</a></li>
+                <li><a href="production.html">Production</a></li>
+            </ul>
+        </nav>
+    </div>
+
+    <!-- Writing -->
+    <div class="writing-section">
+       <div class="page-title"> 
+          <p>Writing</p>
+       </div>
+
+       <!-- Grid format -->
+       <!-- <div class="parent">
+        <div class="child">
+          <div class="img-placeholder"><img src="assets/writings/pachinko.png"></div>
+          <a href="https://drive.google.com/file/d/1BOIQxCw_9EReAyaXPohpMhp0z82KncKl/view?usp=drivesdk" target="_blank">Pachinko and the Possibilities of a Global Audience</a></div>
+        <div class="child">
+          <div class="img-placeholder"><img src="assets/writings/hager.png"></div>
+          <a href="https://sites.lsa.umich.edu/mqr/2024/04/meet-our-contributors-issue-632-spring-2024/" target="_blank">Hager Fikir | ሐገር ፍቅር</a></div>
+        <div class="child">
+          <div class="img-placeholder">Image</div>
+          <a href="https://www.kwelijournal.org/fiction/2022/6/23/fir-by-heran-abate" target="_blank">Firé | ፍሬ</a></div>
+        <div class="child">
+          <div class="img-placeholder"><img src="assets/writings/joint-emotional.jpg"></div>
+          <a href="https://publicseminar.org/essays/a-joint-emotional-world/" target="_blank">A Joint Emotional World: Edwidge Danticat</a></div>
+        <div class="child">
+          <div class="img-placeholder"><img src="assets/writings/time-travelin.jpg"></div>
+          <a href="https://africasacountry.com/2019/12/time-travelin" target="_blank">Time Travelin’</a></div>
+        <div class="child">
+          <div class="img-placeholder">Image</div>
+          <a href="https://www.kirkusreviews.com/book-reviews/chris-brazier/redemption-song-and-other-stories/" target="_blank">Calling the Clouds Home</a></div>
+       </div> -->
+
+       <!-- <div class="work-list"> 
+          <div>
+            <a href="https://drive.google.com/file/d/1BOIQxCw_9EReAyaXPohpMhp0z82KncKl/view?usp=drivesdk" target="_blank">Pachinko and the Possibilities of a Global Audience</a>
+            <a href="https://sites.lsa.umich.edu/mqr/2024/04/meet-our-contributors-issue-632-spring-2024/" target="_blank">Hager Fikir | ሐገር ፍቅር</a>
+            <a href="https://www.kwelijournal.org/fiction/2022/6/23/fir-by-heran-abate" target="_blank">Firé | ፍሬ</a>
+            <a href="https://publicseminar.org/essays/a-joint-emotional-world/" target="_blank">A Joint Emotional World: Edwidge Danticat</a>
+            <a href="https://africasacountry.com/2019/12/time-travelin" target="_blank">Time Travelin’</a>
+            <a href="https://www.kirkusreviews.com/book-reviews/chris-brazier/redemption-song-and-other-stories/" target="_blank">Calling the Clouds Home</a>
+          </div>
+       </div> -->
+
+      <div class="work-list">
+
+        <div class="work-item about-textflames">
+            <a href="https://drive.google.com/file/d/1BOIQxCw_9EReAyaXPohpMhp0z82KncKl/view?usp=drivesdk" target="_blank">
+                Pachinko and the Possibilities of a Global Audience
+            </a>
+            <img class="work-image" src="assets/writings/pachinko.png" alt="Pachinko">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://sites.lsa.umich.edu/mqr/2024/04/meet-our-contributors-issue-632-spring-2024/" target="_blank">
+                Hager Fikir | ሐገር ፍቅር
+            </a>
+            <img class="work-image" src="assets/writings/hager.png" alt="Hager Fikir">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://www.kwelijournal.org/fiction/2022/6/23/fir-by-heran-abate" target="_blank">
+                Firé | ፍሬ
+            </a>
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://publicseminar.org/essays/a-joint-emotional-world/" target="_blank">
+                A Joint Emotional World: Edwidge Danticat
+            </a>
+            <img class="work-image" src="assets/writings/joint-emotional.jpg" alt="A Joint Emotional World">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://africasacountry.com/2019/12/time-travelin" target="_blank">
+                Time Travelin’
+            </a>
+            <img class="work-image" src="assets/writings/time-travelin.jpg" alt="Time Travelin">
+        </div>
+    
+        <div class="work-item about-textflames">
+            <a href="https://www.kirkusreviews.com/book-reviews/chris-brazier/redemption-song-and-other-stories/" target="_blank">
+                Calling the Clouds Home
+            </a>
+      </div>
+  
+    </div>
+
+    <div style="margin-bottom: 20vh"></div>
+    <script src="script.js">
+    </script>
+  </body>
+</html>
